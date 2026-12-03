@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Waliston | Digital Frontier — Engenharia de Soluções Digitais</title>
+  <meta name="description"
+    content="Waliston Eurípedes: Fullstack Developer, Software Engineer e Cybersecurity. Sistemas web, APIs e software sob medida com segurança desde a arquitetura.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <canvas id="stage" aria-hidden="true"></canvas>
+
+  <header>
+    <div class="brand">WALI<span>STON</span></div>
+    <nav id="nav" aria-label="Navegação principal"></nav>
+    <button id="modeW" type="button">Caminhar</button>
+    <button id="mode" type="button">Modo simples</button>
+    <button id="exit" type="button">↩ Voltar ao portal</button>
+    <a class="btn" id="hc" href="mailto:wesantosdev@gmail.com">Contato</a>
+  </header>
+
+  <div id="hud" aria-live="polite"><b id="hudName">NÚCLEO CENTRAL</b><span id="hudHelp">Clique nos módulos, use ← → ou o
+      menu. ESC volta ao núcleo.</span></div>
+
+  <div id="intro" role="dialog" aria-labelledby="introH">
+    <div>
+      <div class="tag">Digital Frontier</div>
+      <h1 id="introH">WALISTON</h1>
+      <div class="tag" style="color:var(--cy)">Fullstack · Software Engineer · Cybersecurity</div>
+      <div class="row"><button class="pri" id="go" type="button">Entrar no portal</button><button id="skip"
+          type="button">Pular exploração</button></div>
+    </div>
+  </div>
+  <div id="flash"></div>
+
+  <canvas id="map" width="120" height="120" aria-hidden="true"></canvas>
+  <div id="stick" aria-hidden="true"><i></i></div>
+  <button id="prompt" type="button" style="display:none"></button>
+  <aside id="panel" aria-label="Conteúdo do setor"><button class="x" id="close" type="button"
+      aria-label="Fechar painel">Fechar ✕</button>
+    <div id="slot"></div>
+  </aside>
+
+  <main id="content">
+    <section class="sec" id="s-identity" data-label="Quem sou eu">
+      <div class="k">01 · Quem sou eu</div>
+      <h2>Waliston Eurípedes</h2>
+      <p>Fullstack Developer · Software Engineer · Cybersecurity.</p>
+      <p>Formação em Sistemas de Informação, com atuação entre desenvolvimento Fullstack e segurança de software.
+        Interesse em arquitetura, APIs, Docker, Linux e aplicações práticas de IA.</p>
+      <p>Projeto e desenvolvo sistemas web, APIs e softwares sob medida. A segurança é parte da arquitetura — não um
+        recurso adicionado depois.</p>
+      <div class="links"><a class="btn pri" href="https://github.com/eu-waliston" target="_blank"
+          rel="noopener">GitHub</a><a class="btn" href="https://www.linkedin.com/in/waliston-euripedes-7b2ba51b0/"
+          target="_blank" rel="noopener">LinkedIn</a></div>
+    </section>
+
+    <section class="sec" id="s-engineering" data-label="O que eu construo">
+      <div class="k">02 · O que eu construo</div>
+      <h2>Fullstack &amp; arquitetura</h2>
+      <p>Soluções para empresas que querem estrutura digital sólida, segura e preparada para crescer.</p>
+      <h3>O que construo</h3>
+      <ul>
+        <li>APIs: arquitetura robusta e integrações, com segurança desde o primeiro endpoint.</li>
+        <li>Sites e portais profissionais, otimizados para SEO e carregamento rápido.</li>
+        <li>Sistemas sob medida e soluções digitais completas, do planejamento ao deploy.</li>
+        <li>Otimização e performance.</li>
+      </ul>
+      <h3>Como trabalho</h3>
+      <ul>
+        <li><b>01</b> Diagnóstico &amp; estratégia</li>
+        <li><b>02</b> Arquitetura &amp; planejamento</li>
+        <li><b>03</b> Desenvolvimento limpo, versionado e testável</li>
+        <li><b>04</b> Entrega &amp; evolução</li>
+      </ul>
+      <h3>Stack</h3>
+      <div class="chips">
+        <span>JavaScript</span><span>TypeScript</span><span>Node.js</span><span>NestJS</span><span>React</span><span>Next.js</span><span>REST
+          &amp;
+          GraphQL</span><span>PostgreSQL</span><span>MongoDB</span><span>Redis</span><span>Docker</span><span>CI/CD</span><span>Cloud</span>
+      </div>
+    </section>
+
+    <section class="sec" id="s-security" data-label="Segurança">
+      <div class="k">03 · Segurança desde a base</div>
+      <h2>Segurança desde a base</h2>
+      <p>Segurança da informação não é custo, é sobrevivência digital.</p>
+      <h3>O que você recebe</h3>
+      <p>Arquitetura secure-by-design, hardening, análise de vulnerabilidades e mitigação contínua de riscos, com base
+        em OWASP.</p>
+      <h3>Para quem é</h3>
+      <p>Plataformas SaaS, soluções fintech, sistemas internos e aplicações que lidam com dados sensíveis.</p>
+      <h3>Por que funciona</h3>
+      <p>Corrigir falhas depois custa mais. Projetar com segurança desde o início protege o crescimento e a reputação do
+        negócio.</p>
+      <h3>Projetos da área</h3>
+      <div class="chips"><span>API-Shield</span><span>SentinelOps</span><span>SentinelNet</span></div>
+      <div class="links"><a class="btn pri"
+          href="mailto:wesantosdev@gmail.com?subject=Avalia%C3%A7%C3%A3o%20de%20seguran%C3%A7a">Solicitar avaliação de
+          segurança</a></div>
+    </section>
+
+    <section class="sec" id="s-lab" data-label="IA & experimentação">
+      <div class="k">04 · IA & experimentação</div>
+      <h2>IA &amp; experimentação</h2>
+      <p>Espaço para aplicações práticas de IA, automações, protótipos e experimentos técnicos.</p>
+      <p>Os experimentos serão publicados aqui conforme ficarem prontos, cada um com contexto, stack e link para o
+        repositório.</p>
+      <div class="links"><a class="btn" href="https://github.com/eu-waliston" target="_blank" rel="noopener">Ver
+          repositórios</a></div>
+    </section>
+
+    <section class="sec" id="s-projects" data-label="Projetos">
+      <div class="k">05 · Projetos</div>
+      <h2>Projetos</h2>
+      <div class="card">
+        <h3>API-Shield</h3>
+        <p>Segurança de APIs: gateway, motor de risco e decisões de segurança.</p>
+      </div>
+      <div class="card">
+        <h3>SentinelOps</h3>
+        <p>Operações e monitoramento: visão geral do produto, fluxos e stack.</p>
+      </div>
+      <div class="card">
+        <h3>SentinelNet</h3>
+        <p>Inteligência de infraestrutura: coleta de sinais, correlação e detecção de anomalias.</p>
+      </div>
+      <div class="card">
+        <h3>NEXUS</h3>
+        <p>Projeto autoral de destaque.</p>
+      </div>
+      <p>Cada case terá problema, arquitetura, stack, contribuição individual, estado do projeto e links de
+        demo/repositório.</p>
+      <div class="links"><a class="btn pri" href="https://github.com/eu-waliston" target="_blank"
+          rel="noopener">Repositórios no GitHub</a></div>
+    </section>
+
+    <section class="sec" id="s-contact" data-label="Entre em contato">
+      <div class="k">06 · Entre em contato</div>
+      <h2>Vamos conversar</h2>
+      <p>Conte sobre seu produto, objetivos e riscos. Eu ajudo você a construir da forma certa.</p>
+      <div class="links"><a class="btn pri" href="mailto:wesantosdev@gmail.com">Enviar e-mail</a><a class="btn"
+          href="https://www.linkedin.com/in/waliston-euripedes-7b2ba51b0/" target="_blank" rel="noopener">LinkedIn</a><a
+          class="btn" href="https://github.com/eu-waliston" target="_blank" rel="noopener">GitHub</a><a class="btn"
+          href="https://wa.me/55981238107" target="_blank" rel="noopener">WhatsApp</a></div>
+      <p style="margin-top:1.5rem;font-size:.8rem">© 2026 · Waliston — Engenharia de Soluções Digitais</p>
+    </section>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+
+</html>
